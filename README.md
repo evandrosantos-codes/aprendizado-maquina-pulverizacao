@@ -1,3 +1,5 @@
+<div align="justify">
+
 # i-Cida: aprendizado de máquina embarcado no auxílio à aplicação de defensivos agrícolas
 
 Código da dissertação de mestrado **“Aplicação de algoritmos de aprendizagem supervisionada de máquina em sistemas embarcados no auxílio à aplicação de defensivos agrícolas”**.
@@ -81,3 +83,5 @@ Os 13 scripts originais (um por algoritmo) continuam disponíveis no [histórico
 > SANTOS, Evandro da Silva dos. *Aplicação de algoritmos de aprendizagem supervisionada de máquina em sistemas embarcados no auxílio à aplicação de defensivos agrícolas*. 2023. Dissertação (Mestrado em Tecnologias Computacionais para o Agronegócio) – Universidade Tecnológica Federal do Paraná, Medianeira, 2023.
 
 A geração de código C++ usa a biblioteca [micromlgen](https://github.com/eloquentarduino/micromlgen), do projeto Eloquent Arduino, cujos exemplos serviram de base aos scripts.
+
+</div>
