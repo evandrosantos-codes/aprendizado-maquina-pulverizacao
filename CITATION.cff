@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Se usar este código, cite a dissertação."
+title: "i-Cida: aprendizado de máquina embarcado no auxílio à aplicação de defensivos agrícolas"
+authors:
+  - family-names: "Santos"
+    given-names: "Evandro da Silva dos"
+repository-code: "https://github.com/evandrosantos-codes/icida-aprendizado-maquina-pulverizacao"
+preferred-citation:
+  type: thesis
+  thesis-type: "Dissertação de mestrado"
+  title: "Aplicação de algoritmos de aprendizagem supervisionada de máquina em sistemas embarcados no auxílio à aplicação de defensivos agrícolas"
+  authors:
+    - family-names: "Santos"
+      given-names: "Evandro da Silva dos"
+  year: 2023
+  institution:
+    name: "Universidade Tecnológica Federal do Paraná"
+  url: "https://repositorio.utfpr.edu.br/srv-riut-s01/api/core/bitstreams/4e647d45-c7da-47de-8165-ee1559d5081c/content"
