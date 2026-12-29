@@ -2,6 +2,15 @@
 
 # i-Cida: aprendizado de máquina embarcado no auxílio à aplicação de defensivos agrícolas
 
+[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org)
+[![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)](https://numpy.org)
+[![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org)
+[![micromlgen](https://img.shields.io/badge/micromlgen-6e7781?logo=python&logoColor=white)](https://github.com/eloquentarduino/micromlgen)
+[![Arduino](https://img.shields.io/badge/Arduino-00878F?logo=arduino&logoColor=white)](https://www.arduino.cc)
+
+[![Última atualização](https://img.shields.io/github/last-commit/evandrosantos-codes/icida-aprendizado-maquina-pulverizacao?label=atualizado)](https://github.com/evandrosantos-codes/icida-aprendizado-maquina-pulverizacao/commits/main)
+[![Dissertação UTFPR](https://img.shields.io/badge/disserta%C3%A7%C3%A3o-UTFPR-f7c600)](https://repositorio.utfpr.edu.br/srv-riut-s01/api/core/bitstreams/4e647d45-c7da-47de-8165-ee1559d5081c/content)
+
 Código da dissertação de mestrado **“Aplicação de algoritmos de aprendizagem supervisionada de máquina em sistemas embarcados no auxílio à aplicação de defensivos agrícolas”**.
 
 | | |
