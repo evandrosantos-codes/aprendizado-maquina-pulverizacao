@@ -64,7 +64,7 @@ python tests/test_treinar.py
 
 ## Firmware (Arduino Mega 2560)
 
-1. Instale pelo Gerenciador de Bibliotecas da IDE do Arduino:
+1. Copie as pastas de `firmware/libraries/` para a pasta `libraries` do seu Arduino (cada biblioteca mantém a própria licença). As usadas pelo programa são:
    - Adafruit BME280 Library 2.2.1
    - Adafruit BusIO 1.7.1
    - Adafruit Unified Sensor 1.1.4
