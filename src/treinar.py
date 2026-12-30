@@ -1,7 +1,5 @@
 """i-Cida: treina, avalia e exporta para C++ os modelos estudados na dissertação.
 
-Autor: Evandro da Silva dos Santos (PPGTCA/UTFPR, 2023).
-
 Uso: python src/treinar.py dados --saida modelos
 A pasta de dados contém um CSV por classe (sim.csv e nao.csv), sem cabeçalho,
 com as colunas: precipitação, temperatura, umidade relativa, velocidade do vento.
