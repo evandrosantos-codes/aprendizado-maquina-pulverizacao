@@ -1,0 +1,21 @@
+[project]
+name = "icida"
+version = "1.0.0"
+description = "Aprendizado de máquina embarcado na aplicação de defensivos agrícolas"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Evandro Santos" }]
+dependencies = [
+    "numpy",
+    "scikit-learn",
+    "micromlgen==1.1.28",
+]
+
+[tool.ruff]
+line-length = 120
+extend-exclude = ["extras", "firmware", "web"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E501", "B905", "E402", "E731", "E741"]  # estilo já existente no código
