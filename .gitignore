@@ -1,5 +1,7 @@
 __pycache__/
 *.pyc
 .venv/
-dados/
-modelos/
+/dados/
+/modelos/
+error_log
+.DS_Store

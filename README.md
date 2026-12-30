@@ -52,6 +52,39 @@ Verificação rápida, sem os dados do INMET (usa dados sintéticos gerados pela
 python tests/test_treinar.py
 ```
 
+## Estrutura do repositório
+
+| Pasta | Conteúdo |
+|---|---|
+| `src/`, `tests/` | treinamento dos modelos em Python |
+| `firmware/` | programa da estação (Arduino) e os modelos `.h` |
+| `web/` | plataforma i-Cida (HTML e PHP) e `schema.sql` |
+| `coleta/` | `Dados.csv`: leituras da estação e respostas dos modelos |
+| `extras/` | algoritmos experimentais, não usados no trabalho; sem garantia de execução |
+
+## Firmware (Arduino Mega 2560)
+
+1. Instale pelo Gerenciador de Bibliotecas da IDE do Arduino:
+   - Adafruit BME280 Library 2.2.1
+   - Adafruit BusIO 1.7.1
+   - Adafruit Unified Sensor 1.1.4
+   - Ethernet 2.0.0
+   - MySQL Connector Arduino 1.2.0
+2. Abra `firmware/Firmware_1.0.0/Firmware_1.0.0.ino`.
+3. Ajuste `server_addr` (IP do servidor MySQL), `ip` (IP da placa), `user` e `password`.
+4. Compile e envie.
+
+## Plataforma web
+
+Requer PHP 7.4 (o código não roda no PHP 8) e MySQL ou MariaDB.
+
+```bash
+mysql -u root -p < web/schema.sql
+php -S localhost:8000 -t web
+```
+
+Acesse `http://localhost:8000`. Usuário e senha de exemplo: `admin` / `admin`. Troque-os antes de publicar em um servidor.
+
 ## Resultados publicados na dissertação
 
 Valores do texto original (Tabelas 1 e 5). Não foram recalculados neste repositório.
@@ -75,7 +108,8 @@ Valores do texto original (Tabelas 1 e 5). Não foram recalculados neste reposit
 - Os rótulos derivam de uma regra determinística sobre as próprias variáveis de entrada. Os modelos aprendem a aproximar essa regra; as métricas não medem deriva observada em campo.
 - A exportação para C++ é feita apenas para árvores e florestas. Em um teste com dados sintéticos, árvores e Random Forest Classifier responderam como no Python em 200 amostras; o Random Forest Regressor, em 97,5%. Nos demais modelos, o micromlgen 1.1.28 não exporta ou o C++ diverge do Python.
 - Com os dados e as versões de bibliotecas atuais, os números podem diferir dos publicados.
-- O firmware do Arduino e a aplicação web (PHP/MySQL) não fazem parte deste repositório.
+- Na versão publicada do firmware, o `INSERT` tem 19 campos para 20 valores: a resposta do LDA cai na coluna do Random Forest Classifier, a do Classifier na do Regressor, e a do Regressor é descartada.
+- As páginas usam o modelo [AdminLTE](https://adminlte.io) e bibliotecas de terceiros, sob as licenças próprias.
 
 ## Diferenças em relação aos scripts originais
 

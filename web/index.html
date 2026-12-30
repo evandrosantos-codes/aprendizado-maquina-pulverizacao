@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+	<title>Login</title>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=0, minimal-ui">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+	<meta name="description" content="" />
+	<meta name="keywords" content="">
+	<meta name="author" content="Phoenixcoded" />
+	<link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
+	<link rel="stylesheet" href="assets/css_geral/style.css">
+	
+	<style>
+            .myVideo {
+                position: fixed;
+                right: 0;
+                bottom: 0;
+                min-width: 100%;
+                min-height: 100%;
+            }
+            .field {     
+                background-color: Transparent;
+                background-repeat:no-repeat;
+                border: none;
+                cursor:pointer;
+                overflow: hidden;
+                color:black;
+            }
+            .control {     
+                background-color: Transparent;
+                background-repeat:no-repeat;
+                border: none;
+                cursor:pointer;
+                overflow: hidden; 
+            }
+            .input {     
+                background-color: Transparent;
+                background-repeat:no-repeat;
+                border: none;
+                cursor:pointer;
+                overflow: hidden; 
+            }
+            .content{     
+                background-color: Transparent;
+                background-repeat:no-repeat;
+                border: none;
+                cursor:pointer;
+                overflow: hidden; 
+            }
+            .button {     
+                background-color: Transparent;
+                background-repeat:no-repeat;
+                border: none;
+                cursor:pointer;
+                overflow: hidden;        
+                color: black;
+                font-size: 16px;
+            }
+            .form-control {     
+                background-color: Transparent;
+                background-repeat:no-repeat;
+                border: none;
+                cursor:pointer;
+                overflow: hidden; 
+                font-size: 16px;
+                text-align: center;
+            }
+	</style>
+	
+</head>
+<body>
+<div class="auth-wrapper">
+        <div class="card borderless "> 
+            <video autoplay muted loop class="myVideo"> <source src="video/video.mp4" type="video/mp4"></video>
+            <div class="row align-items-center ">
+				<div class="col-md-12">
+					<div class="content">
+						<h4 class="mb-3 f-w-400"> <font face="Times" size = "6"><center><b><i>i</i>-cida</b> </center></font></h4>
+						<hr>
+						<div class="form-group mb-3"></div>
+    						<div class="box">
+    							   <form action="login.php" method="POST">
+    								<div class="field">
+    									<div class = "control">
+    										<center><b>Usuário = admin</b></center><input name="usuario" class="form-control" id="usuario" placeholder="">
+    								    </div>
+    								</div>    
+    
+    					            	<hr>
+    						            <div class="field">
+    								       <div class = "control">
+    										    <center><b>Senha =  admin </b></center> <input type="password"  name ="senha" class="form-control" id="senha" placeholder="">
+    								        </div>
+    					                <hr>
+    					 	            <center><button class=" button"><b>Entrar</b></button></center>
+					                	</div>	            
+				                    </form>
+			                </div>
+			            </div>
+        			</div>         
+        		</div>
+        	</div>
+</div>
+
+<script src="assets/js/plugins/bootstrap.min.js"></script>
+<script src="assets/js/pcoded.min.js"></script>
+</body>
+</html>

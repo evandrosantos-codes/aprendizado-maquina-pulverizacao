@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Painel de Controle</title>
+  
+  <link rel="stylesheet" href="plugins/fontawesome-free/css/all.min.css">
+  <link rel="stylesheet" href="https://code.ionicframework.com/ionicons/2.0.1/css/ionicons.min.css">
+  <link rel="stylesheet" href="plugins/tempusdominus-bootstrap-4/css/tempusdominus-bootstrap-4.min.css">
+  <link rel="stylesheet" href="plugins/icheck-bootstrap/icheck-bootstrap.min.css">
+  <link rel="stylesheet" href="plugins/jqvmap/jqvmap.min.css">
+  <link rel="stylesheet" href="dist/css/adminlte.min.css">
+  <link rel="stylesheet" href="plugins/overlayScrollbars/css/OverlayScrollbars.min.css">
+  <link rel="stylesheet" href="plugins/daterangepicker/daterangepicker.css">
+  <link rel="stylesheet" href="plugins/summernote/summernote-bs4.min.css">
+
+  <script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
+  
+    <style>
+        [style*="--aspect-ratio"] > :first-child {
+          width: 100%;
+        }
+        
+        [style*="--aspect-ratio"] > img {  
+          height: auto;
+        }
+        
+        @supports (--custom:property) {
+          [style*="--aspect-ratio"] {
+            position: relative;
+          }
+          
+          [style*="--aspect-ratio"]::before {
+            content: "";
+            display: block;
+            padding-bottom: calc(100% / (var(--aspect-ratio)));
+          }
+          
+          [style*="--aspect-ratio"] > :first-child {
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 100%;
+          }  
+        }
+    </style>  
+    
+</head>
+
+<body class="hold-transition sidebar-mini layout-fixed"  style="height:75%; width:100%" oncontextmenu="return false" ondragstart="return false" onselectstart="return false">
+  
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<div class="wrapper">
+        <!-- Pré-Carregador -->
+        <div class="preloader flex-column justify-content-center align-items-center">
+            <img class="animation__shake" src="dist/img/AdminLTELogo.png" alt="AdminLTELogo" height="200" width="200">
+        </div>
+    
+            <nav class="main-header navbar navbar-expand navbar-white navbar-light">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" data-widget="pushmenu" href="#" role="button"><i class="fas fa-bars"></i></a>
+                    </li>
+                    <li class="nav-item d-none d-sm-inline-block">
+                        <a href="index.html" class="nav-link">Sair</a>
+                    </li>
+                </ul>
+                
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" data-widget="navbar-search" href="#" role="button">
+                          <i class="fas fa-search"></i>
+                        </a>
+                        <div class="navbar-search-block">
+                            <form class="form-inline">
+                                <div class="input-group input-group-sm">
+                                    <input class="form-control form-control-navbar" type="search" placeholder="Buscar" aria-label="Search">
+                                            <button class="btn btn-navbar" type="submit">
+                                                <i class="fas fa-search"></i>
+                                             </button>
+                                            <button class="btn btn-navbar" type="button" data-widget="navbar-search">
+                                                 <i class="fas fa-times"></i>
+                                            </button>
+                                </div>
+                            </form>
+                        </div>
+                        <li class="nav-item">
+                            <a class="nav-link" data-widget="fullscreen" href="#" role="button">
+                            <i class="fas fa-expand-arrows-alt"></i>
+                            </a>    
+                        </li>
+                </ul>
+            </nav>
+
+    <!-- Recipiente da barra lateral principal-->
+    <aside class="main-sidebar sidebar-dark-primary elevation-4">
+        <a href="index.html" class="brand-link">
+            <img src="dist/img/AdminLTELogo.png" alt="AdminLTE Logo" class="brand-image img-circle elevation-3" style="opacity: .8">
+          <span class="brand-text font-weight-light"><i><font face="Times">Iagritech</font></i></span>
+        </a>
+    
+        <!-- Barra Lateral -->
+        <div class="sidebar">
+            <!-- Sidebar user panel (optional) -->
+            <div class="user-panel mt-3 pb-3 mb-3 d-flex">
+                <div class="image">
+                    <img src="dist/img/user2-160x160.jpg" class="img-circle elevation-2" alt="User Image">
+                </div>
+                <div class="info">
+                    <a href="#" class="d-block">Administrador</a>
+                </div>
+            </div>
+      
+        <!-- Sidebar Menu -->
+            <nav class="mt-2">
+                <ul class="nav nav-pills nav-sidebar flex-column" data-widget="treeview" role="menu" data-accordion="false">
+                    <li class="nav-item">
+                        <a href="painel-de-controle.html" class="nav-link active">
+                            <i class="nav-icon fas fa-tachometer-alt"></i>
+                                <p>Painel de Controle</p>
+                                    </a>
+                                        <ul class="d-block"></ul> 
+                    </li>
+                    
+                    <li class="nav-item">
+                        <a href="ml.html" class="nav-link active">
+                            <i class="nav-icon fas fa-microchip"></i>
+                                <p>AM</p>
+                                    </a>
+                                        <ul class="d-block"></ul> 
+                    </li>
+                    
+                    <li class="nav-item">
+                        <a href="satelite.html" class="nav-link active">
+                            <i class="nav-icon fas fa-satellite"></i>
+                                <p>Satélite</p>
+                                    </a>
+                                        <ul class="d-block"></ul> 
+                    </li>
+                    
+                    <li class="nav-item">
+                        <a href="dados_globais.html" class="nav-link active">
+                            <i class="nav-icon fas fa-globe"></i>
+                                <p>Dados Globais</p>
+                                    </a>
+                                        <ul class="d-block"></ul> 
+                    </li>
+                    
+                    <li class="nav-item">
+                        <a href="localizacao.html" class="nav-link active">
+                            <i class="nav-icon fa fa-map-marker"></i>
+                                <p>Localização</p>
+                                    </a>
+                                        <ul class="d-block"></ul> 
+                    </li>
+                     
+                     <li class="nav-item">
+                        <a href="cameras.html" class="nav-link active">
+                            <i class="nav-icon fa fa-video "></i>
+                                <p>Monitoramento</p>
+                                    </a>
+                                        <ul class="d-block"></ul> 
+                    </li>
+                    
+                    <li class="nav-item">
+                        <a href="sobre.html" class="nav-link active">
+                            <i class="nav-icon fa fa-file"></i>
+                                <p>Sobre</p>
+                                    </a>
+                                        <ul class="d-block"></ul> 
+                    </li>
+                    
+                    <!-- Cód link externo previsão do tempo, deixar temporariamente para teste-->
+                    <p>
+                    <div id="cont_38cb76bfa48bd3ea15536aa1dcbf2a88"><script type="text/javascript" async src="https://www.tempo.com/wid_loader/38cb76bfa48bd3ea15536aa1dcbf2a88"></script></div>  
+                     <p>
+                    <p>
+                    <iframe frameborder="0" src="Dados/hora.php"  width="250px" style="height: 75px"></iframe>
+                </ul>
+            </nav>
+        </div>
+    </aside>
+
+    <!-- Embalador de conteúdo. Contém o conteúdo da página-->
+    <div class="content-wrapper">
+        <!-- Content Header (Page header) -->
+        <div class="content-header">
+            <div class="container">
+                <div class="row mb-2">
+                    <div class="col-sm-6">
+                        <h4 class="m-0">Sobre o Projeto</h4>
+                </div>
+                    <div class="col-sm-6">
+                    </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Inicio content blocos de dados -->
+    <section class="content">
+        <div class="container-fluid">
+            <div class="container">
+            <div class="row">
+                <center><h4>Aplicação de aprendizagem de máquina em sistemas embarcados no auxílio à pulverização agrícola</h4></center>
+                <br>
+               <h4>Resumo</h4>  
+                    <p align="justify" font="Times" font-size="10px">
+                    &nbsp;&nbsp;&nbsp;&nbsp;Este projeto tem como objetivo a implantação de aprendizagem de máquina com dados de estação meteorológica, 
+                    buscando melhorar a eficiência na aplicação de defensivos agrícolas com a análise dos dados coletados em tempo real, 
+                    reduzindo assim a deriva, diminuindo os riscos de contaminação ambiental, da exposição direta e indireta aos seres humanos, 
+                    e proporcionando maior economia ao produtor rural. Para a realização deste trabalho, será confeccionado uma estação meteorológica 
+                    somada a sensores de umidade do solo, as quais fornecem dados ao aplicativo I-CIDA, também desenvolvido neste projeto. 
+                    O algoritmo de aprendizagem de máquina será utilizado neste projeto, que consiste no aprendizado do sistema sem ser necessariamente programado. 
+                    Ao final deste trabalho, espera-se que o sistema seja capaz de por si só decidir qual o melhor momento para aplicar os 
+                    defensivos agrícolas, informando a resposta ao usuário pelo aplicativo.
+                    <br>
+                <h4>Introdução</h4>
+                    <p align="justify" font="Times" font-size="10px">
+                    &nbsp;&nbsp;&nbsp;&nbsp;O crescimento populacional, e consequentemente a maior demanda por alimentos, faz com que haja necessidade de se obter maiores níveis de produtividade das áreas agrícolas. Isso leva os produtores a buscarem por técnicas mais eficientes as quais possibilitem satisfazer as necessidades nutricionais, o aumento da produtividade em áreas já exploras e a garantia da qualidade dos alimentos para o mercado interno e externo. 
+                    <br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;Porém, para se atingir produções satisfatórias de alimentos em escala comercial, têm-se a necessidade de utilizar diversos métodos para o domínio do cultivo, sendo o uso de defensivos agrícolas no controle de plantas daninhas, insetos e doenças cada vez mais intenso. No entanto, o aumento do uso desses insumos, juntamente com a diversidade de produtos utilizados, é um problema a ser estudado, principalmente no que se refere à precisão das pulverizações.
+                    <br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;O tratamento fitossanitário, para ser eficiente, não depende somente da quantidade de ingrediente ativo depositado no alvo, mas também da uniformidade e distribuição sobre a superfície a qual se deseja atingir. Dessa forma, os equipamentos de pulverização têm a função de distribuir o produto com tamanho de gotas adequado sobre esse alvo (FOLONI, 1995; RODRIGUES, 2006) e ao mesmo tempo, evitar que esse produto seja depositado fora do local desejado (deriva) e venha a ocasionar problemas ambientais e sociais. 
+                    <br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;O uso excessivo de defensivos agrícolas para proteção de plantas, não somente é antieconômico, como também provoca consequências adversas a saúde humana, ao meio ambiente e a agricultura. Estes problemas se dão muitas vezes por falta de planejamento, por realização de operações com equipamentos mal regulados ou calibrados, e ainda, por condução das atividades fora das condições ideais de trabalho, o que por consequência, pode resultar em resíduos nos alimentos, poluição ambiental, resistência de plantas daninhas, insetos e doenças aos ingredientes ativos.
+                    <br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;Dessa forma, inúmeros avanços tecnológicos visando eficiência nas aplicações de defensivos vem sendo desenvolvidos. Tais avanços tem como principal objetivo adicionar a quantidade recomendada de ingrediente ativo no alvo, da maneira mais eficiente e econômica possível (CAMPAGNOLO, 2020). 
+                    <br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;Dentre as inúmeras formas, uma das mais proeminentes tecnologias de melhoria na aplicação é através do uso da inteligência artificial. Para tal, é necessário fazer com que um sistema aprenda as condições ideias para a aplicação dos defensivos, aprendizado esse pertencente a um subcampo da inteligência artificial, conhecido popularmente como aprendizagem de máquina, ou Machine Learning. 
+                    <br>
+                <h4>Hipótese</h4>
+                   <p align="justify" font="Times" font-size="10px">
+                    &nbsp;&nbsp;&nbsp;&nbsp;A utilização de aprendizado de máquina (AM) é eficiente em determinar o melhor momento de aplicação dos defensivos agrícolas, uma vez que seja treinada para tal função. Aprendizado de máquina é uma área de pesquisa da Inteligência Artificial que visa o desenvolvimento de programas de computador com a capacidade de aprender a executar uma determinada tarefa com sua própria experiência (FACELI et. al., 2011). 
+                    <br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;A mensuração e transmissão de informações de estações meteorológicas locais para a máquina auxilia a tomada de decisão para o melhor momento das aplicações de defensivos e evitar perdas por deriva. Em síntese, a deriva ocorre quando a trajetória da gota é desviada durante a aplicação de um defensivo, fazendo com que o produto não atinja o alvo desejado (AGRIC, 2021). Esse desvio pode acontecer por endoderiva, onde ocorre o escorrimento do produto na planta, por exoderiva, quando ocorre o transporte das gotas produzidas na pulverização pela ação do vento ou evaporação. 
+                    <br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;Pulverizadores que operam com auxílio de informações sobre as condições de aplicação são mais eficientes na utilização de insumos e na redução da exoderiva e endoderiva, pois podem evitar, contornar ou analisar problemas como, tamanho da gota, tipo de bico, vazão do bico, pressão, ângulo do jato e propriedades do liquido, além dos acessos em tempo real as condições climáticas presentes em sua localização (AGRIC, 2021). 
+                    <br>
+                <h4>Objetivos</h4> 
+                    <p align="justify" font="Times" font-size="10px">
+                    <b>Objetivo Geral</b>
+                    <br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&rtrif;Desenvolver uma estação meteorológica e utilizar de seus dados para, através da inteligência artificial, 
+                    encontrar o melhor momento para aplicar ou evitar a pulverização visando aumentar a eficiência das aplicações de defensivos agrícolas. 
+                    <br>
+                    <b>Objetivos Especificos</b>
+                    <br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&rtrif;Desenvolver estação meteorológica para coletar os dados locais relativos às condições climáticas e de solo.
+                    <br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&rtrif;Utilizar os dados em aprendizagem de máquina para transmitir para o pulverizador as condições favoráveis e não favoráveis para a aplicação de defensivos agrícolas
+                    <br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&rtrif;Desenvolver um aplicativo capaz de mostrar os dados em tempo real ao produtor.
+                    <br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&rtrif;Auxiliar a tomada de decisão na aplicação de defensivos agrícolas.
+                    <br>
+                <h4>Justificativa</h4>
+                    <p align="justify" font="Times" font-size="10px">
+                    &nbsp;&nbsp;&nbsp;&nbsp;A tecnologia de aplicação corresponde a uma associação de conhecimentos que tem como finalidade obter uma pulverização de qualidade, com grande eficiência na colocação e distribuição dos defensivos agrícolas no alvo, sem ocasionar desperdícios, tornando a operação viável financeiramente e com o menor impacto ambiental (RAETANO, 2019).
+                    <br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;Os defensivos agrícolas, inicialmente considerados como expoentes do progresso rural, são produtos químicos, físicos ou biológicos usados no controle de seres vivos considerados nocivos ao homem, sua criação e suas plantações. São também conhecidos por agrotóxicos, pesticidas, praguicidas ou produtos fitossanitários. Dentre estes termos, o termo agrotóxico é o termo utilizado pela legislação brasileira (SCHIESARI, 2021).
+                    <br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;Duas particularidades, entretanto, devem ser acentuadas quando se examinam os efeitos adversos desses produtos e os efeitos inter-relacionados, a persistência dos resíduos no ambiente e nos alimentos e os danos para a saúde, os quais são geralmente insidiosos e aparecem depois de um longo tempo (AMARO, 1996). Apesar dos declarados benefícios trazidos pelos defensivos em termos de produtividade agrícola e, consequentemente, econômicos, não é novidade seus perigos para a saúde humana e para o meio ambiente. 
+                    <br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;Esses são alguns dos problemas da ocorrência da deriva, além da perda de produtos e aplicação de doses inadequadas em campo. Para ANDEF (2010) o controle da deriva é dever de todo agricultor visto que, além de representar uma fonte considerável de prejuízos, é a responsável pela contaminação do trabalhador e do ambiente. Portanto, para se fazer um controle efetivo, é necessário conhecer pelo menos alguns dos princípios básicos da aplicação de defensivos agrícolas. 
+                    <br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;Vários são os fatores não controláveis nesse processo, por outro lado, também vários são aqueles passíveis de serem adequados, para que as perdas se situem dentro de um limite aceitável, principalmente não interferindo na eficiência dos produtos utilizados. Dessa forma, o ajustamento da tecnologia de aplicação às condições climáticas do local favorece a eficiência da aplicação. 
+                    <br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;Para um bom resultado, geralmente, devem ser evitadas as aplicações com umidade relativa do ar abaixo de 55% e temperatura ambiente superior aos 30. A velocidade do vento no momento da aplicação influencia na deposição de gotas no alvo, sendo valores entre 3 e 10 km/h utilizados como referência para a maioria das aplicações. No caso de velocidade de vento superior a 10 km/h pode ocorrer o aumento da deriva, principalmente quando utilizadas gotas finas ou muito finas, implicando em perdas e aumento no custo da aplicação (BONADIO et al., 2015).
+                <h4>Resultados Esperados</h4>
+                    <br>
+                    <p align="justify" font="Times" font-size="10px">
+                    &nbsp;&nbsp;&nbsp;&nbsp;O uso dos dados climáticos disponibilizados em aplicativo facilita a visualização das condições meteorológicas para a eficiência das aplicações, principalmente no que se refere a previsão de chuva na lavoura de forma local. Portando, com os dados a tomada de decisão torna-se mais precisa, minimizando os erros e consequentemente os impactos causados pelo uso no momento equivocado do produto fitossanitário.
+                    <br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;Quanto a estação meteorológica, espera-se a coleta de dados de forma consistente e periódica, com seus dados sendo arquivados tanto em datalogger, como na base de dados do sistema para futuras analises e entendimento da dinâmica do clima local. Da mesma forma, quanto aos dados coletados do sensor de umidade do solo presente na estação, que depois de armazenados podem ser de grande valia para a tomada de decisão na empresa rural. 
+                    <br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;A utilização de tecnologias computacionais capazes de auxiliarem na tomada de decisão quanto a pulverização, como a inteligência artificial, proporciona maior facilidade na tomada de decisão quanto ao momento de realizar a aplicação de defensivos agrícolas. Portanto, com os dados analisados em tempo real, estima-se que o micro controlador seja capaz de efetuar todos os cálculos necessários e análises das variáveis nele existentes e apresentar uma resposta para o requerido problema.
+                    <br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;Tais dados podem ser apresentados e analisados via smartphones. Com o aplicativo a facilidade de visualização de dados torna-se maior e mais rápida. A portabilidade de aparelhos celulares facilitam sua utilização, dessa forma, é possível o responsável pela aplicação monitorar os dados em tempo real pelo aparelho, inclusive durante a execução do procedimento.    
+                </p> 
+                     
+                </div>
+                </div>
+
+    <!-- fim bloco de dados-->
+            
+        </div>
+    </section>    
+    <!-- Fim content  blocos de dados -->
+</div>
+
+        <!-- rodapé -->
+        <footer class="main-footer">
+            <center>
+            <strong>IAgritech &copy; 2021-2023 <a href="https://www.IAgritech.com.br">IAgritech</a>.</strong>
+            Todos os Direitos Reservados.
+            <div class="float-right d-none d-sm-inline-block">
+               <b>Versão</b> 1.0.1
+            </div>
+            </center>
+        </footer>
+            <!-- fim rodapé -->
+</div> <!--Fim /wrapper -->
+
+<script src="plugins/jquery/jquery.min.js"></script>
+<script src="plugins/jquery-ui/jquery-ui.min.js"></script>
+<script>
+  $.widget.bridge('uibutton', $.ui.button)
+</script>
+<script src="plugins/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="plugins/chart.js/Chart.min.js"></script>
+<script src="plugins/sparklines/sparkline.js"></script>
+<script src="plugins/jqvmap/jquery.vmap.min.js"></script>
+<script src="plugins/jqvmap/maps/jquery.vmap.usa.js"></script>
+<script src="plugins/jquery-knob/jquery.knob.min.js"></script>
+<script src="plugins/moment/moment.min.js"></script>
+<script src="plugins/daterangepicker/daterangepicker.js"></script>
+<script src="plugins/tempusdominus-bootstrap-4/js/tempusdominus-bootstrap-4.min.js"></script>
+<script src="plugins/summernote/summernote-bs4.min.js"></script>
+<script src="plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js"></script>
+<script src="dist/js/adminlte.js"></script>
+
+<script src="dist/js/pages/dashboard.js"></script>
+</body>
+</html>
