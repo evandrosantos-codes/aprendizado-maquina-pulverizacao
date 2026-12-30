@@ -25,6 +25,45 @@ Código da dissertação de mestrado **“Aplicação de algoritmos de aprendiza
 
 A deriva na pulverização depende das condições do tempo no momento da aplicação. O trabalho construiu uma estação meteorológica embarcada (Mega 2560, Ethernet W5500 e sensor BME280, com anemômetro e pluviômetro) que executa modelos de classificação no próprio microcontrolador e informa, na plataforma web **i-Cida**, se o momento é adequado para pulverizar.
 
+## Arquitetura
+
+```mermaid
+flowchart TB
+    subgraph TREINO["Treinamento (computador)"]
+        INMET[("Dados do INMET")] --> PY["src/treinar.py<br/>scikit-learn"]
+        PY -->|micromlgen| H["Modelos .h<br/>árvores e florestas"]
+    end
+
+    subgraph ESTACAO["Estação (firmware/)"]
+        BME["BME280<br/>temperatura, umidade, pressão"] --> MEGA
+        PLUV["Pluviômetro"] --> MEGA
+        SOLO["Umidade do solo"] --> MEGA
+        VENTO["Vento<br/>valores aleatórios nesta versão"] -.-> MEGA
+        MEGA["Arduino Mega 2560<br/>classificação embarcada"]
+    end
+
+    subgraph SERVIDOR["Servidor (web/)"]
+        BD[("MySQL: banco_de_dados<br/>tabela DADOS")]
+        LOGINBD[("MySQL: iagrit23_estacao<br/>tabela usuario")]
+        PHP["PHP: Dados/ e Algoritmos/"]
+        LOGIN["login.php"]
+        HTML["Páginas i-Cida (HTML)"]
+    end
+
+    USUARIO(["Navegador do usuário"])
+
+    H -.->|compilados no firmware| MEGA
+    MEGA -->|"INSERT via Ethernet W5500"| BD
+    BD -->|SELECT| PHP
+    PHP -->|"quadros atualizados a cada 5 s"| HTML
+    HTML <--> USUARIO
+    USUARIO -->|usuário e senha| LOGIN
+    LOGIN --> LOGINBD
+    LOGIN -->|acesso liberado| HTML
+```
+
+Os modelos `.h` incluídos em `firmware/` são os do trabalho original; `src/treinar.py` é a versão reorganizada que os gera novamente.
+
 ## Dados e rotulagem
 
 - Fonte: estação automática do INMET em Maringá (PR), de 21/11/2006 a 30/04/2022.
