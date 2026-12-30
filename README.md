@@ -6,6 +6,7 @@
 [![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white)](https://isocpp.org)
 [![Dissertação UTFPR](https://img.shields.io/badge/disserta%C3%A7%C3%A3o-UTFPR-f7c600)](https://repositorio.utfpr.edu.br/srv-riut-s01/api/core/bitstreams/4e647d45-c7da-47de-8165-ee1559d5081c/content)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](https://html.spec.whatwg.org)
+[![Licença: direitos reservados](https://img.shields.io/badge/licen%C3%A7a-direitos%20reservados-lightgrey)](LICENSE)
 [![micromlgen](https://img.shields.io/badge/micromlgen-6e7781?logo=python&logoColor=white)](https://github.com/eloquentarduino/micromlgen)
 [![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)](https://www.mysql.com)
 [![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)](https://numpy.org)
@@ -151,6 +152,7 @@ Valores do texto original (Tabelas 1 e 5). Não foram recalculados neste reposit
 - A exportação para C++ é feita apenas para árvores e florestas. Em um teste com dados sintéticos, árvores e Random Forest Classifier responderam como no Python em 200 amostras; o Random Forest Regressor, em 97,5%. Nos demais modelos, o micromlgen 1.1.28 não exporta ou o C++ diverge do Python.
 - Com os dados e as versões de bibliotecas atuais, os números podem diferir dos publicados.
 - Na versão publicada do firmware, o `INSERT` tem 19 campos para 20 valores: a resposta do LDA cai na coluna do Random Forest Classifier, a do Classifier na do Regressor, e a do Regressor é descartada.
+- Na versão publicada do firmware, a velocidade (0 a 14 km/h) e a direção (0 a 359°) do vento são sorteadas com `random()`, porque os sensores falharam; elas só são substituídas quando uma leitura chega pela porta serial. Como a velocidade do vento é uma das entradas dos modelos, sem essa leitura a decisão de pulverizar não reflete o vento real e não deve ser usada em campo.
 - As páginas usam o modelo [AdminLTE](https://adminlte.io) e bibliotecas de terceiros, sob as licenças próprias.
 
 ## Diferenças em relação aos scripts originais
@@ -168,5 +170,9 @@ Os 13 scripts originais (um por algoritmo) continuam disponíveis no [histórico
 > SANTOS, Evandro da Silva dos. *Aplicação de algoritmos de aprendizagem supervisionada de máquina em sistemas embarcados no auxílio à aplicação de defensivos agrícolas*. 2023. Dissertação (Mestrado em Tecnologias Computacionais para o Agronegócio) – Universidade Tecnológica Federal do Paraná, Medianeira, 2023.
 
 A geração de código C++ usa a biblioteca [micromlgen](https://github.com/eloquentarduino/micromlgen), do projeto Eloquent Arduino, cujos exemplos serviram de base aos scripts.
+
+## Licença
+
+Copyright (c) 2026 Evandro Santos. Todos os direitos reservados. Veja as condições em [LICENSE](LICENSE). Os componentes de terceiros mantêm suas próprias licenças.
 
 </div>

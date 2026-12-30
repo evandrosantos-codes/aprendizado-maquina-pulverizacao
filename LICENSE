@@ -1,0 +1,17 @@
+Copyright (c) 2026 Evandro Santos. Todos os direitos reservados.
+
+É permitido baixar, compilar e usar este programa gratuitamente para fins
+pessoais, de estudo e de pesquisa, inclusive com modificações para uso próprio.
+
+A redistribuição, com ou sem modificações, só é permitida quando:
+
+1. o autor autorizar previamente por escrito;
+2. este aviso de copyright e estas condições forem mantidos; e
+3. não houver venda nem outro uso comercial.
+
+O PROGRAMA É FORNECIDO "NO ESTADO EM QUE SE ENCONTRA", SEM GARANTIA DE
+QUALQUER TIPO. O AUTOR NÃO SE RESPONSABILIZA POR DANOS DECORRENTES DO SEU USO.
+
+Os componentes de terceiros incluídos (bibliotecas do Arduino em
+firmware/libraries/, modelo AdminLTE e demais bibliotecas em web/) não são
+cobertos por este aviso e permanecem sujeitos às suas próprias licenças.
