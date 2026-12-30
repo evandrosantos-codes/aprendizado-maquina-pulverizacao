@@ -1,6 +1,6 @@
 <div align="justify">
 
-# i-Cida: aprendizado de máquina embarcado no auxílio à aplicação de defensivos agrícolas
+# Aprendizado de máquina embarcado no auxílio à aplicação de defensivos agrícolas
 
 [![Arduino](https://img.shields.io/badge/Arduino-00878F?logo=arduino&logoColor=white)](https://www.arduino.cc)
 [![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white)](https://isocpp.org)
