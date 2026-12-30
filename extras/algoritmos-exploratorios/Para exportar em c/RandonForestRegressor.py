@@ -19,7 +19,7 @@ def load_features(folder):
     return dataset, classmap
 
 
-features, classmap = load_features('/Volumes/Macintosh HD 2/Mestrado - PPGTCA/Programas/Dados/DATA_SET')
+features, classmap = load_features('dados/DATA_SET')
 X, y = features[:, :-1], features[:, -1]
 X_train, x_test, y_train, y_test = train_test_split(X, y, test_size=0.3, random_state=7)
 classifier = RandomForestRegressor().fit(X_train, y_train)

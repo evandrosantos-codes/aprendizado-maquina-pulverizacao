@@ -12,13 +12,13 @@ from sklearn.preprocessing import MinMaxScaler
 from sklearn.svm import SVC
 
 # Dados e mostras as 5 primeiras linhas
-df = pd.read_csv('/Volumes/Macintosh HD 2/Mestrado - PPGTCA/Programas/Dados/dados.csv', delimiter=';',
+df = pd.read_csv('dados/dados.csv', delimiter=';',
                  encoding='ISO-8859-1')
 df.head(2)
 print(df)
 
 # Calcula o tamanho do arquivo
-sz = os.path.getsize('/Volumes/Macintosh HD 2/Mestrado - PPGTCA/Programas/Dados/dados.csv')
+sz = os.path.getsize('dados/dados.csv')
 sz = ((sz / 1024) / 1024)
 colunas = df.shape[1]
 

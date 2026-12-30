@@ -18,7 +18,7 @@ char user[] = "admin";
 char password[] = "admin";
 
 /*Conexão com banco de dados*/
-char INSERT_DATA[] = "INSERT INTO iagrit23_DADOS_ESTACAO.DADOS(id,Temp,Umid,PresAtm,SenTermica,PontOrvalho,PluvAcum,VelVento,Acertos,DirVento,FormNuvens,UmidSolo,DecisionTreeClassifier,DecisionTreeRegressor,ExtraTreeClassifier,GaussianNB,LinearRegressor,RandomForestClassifier,RandomForestRegressor) VALUES (%d,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)";
+char INSERT_DATA[] = "INSERT INTO banco_de_dados.DADOS(id,Temp,Umid,PresAtm,SenTermica,PontOrvalho,PluvAcum,VelVento,Acertos,DirVento,FormNuvens,UmidSolo,DecisionTreeClassifier,DecisionTreeRegressor,ExtraTreeClassifier,GaussianNB,LinearRegressor,RandomForestClassifier,RandomForestRegressor) VALUES (%d,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)";
 
 EthernetClient client;
 MySQL_Connection conn(&client);

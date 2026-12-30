@@ -1,6 +1,6 @@
 -- Montado a partir das consultas do firmware e do PHP (os tipos foram inferidos).
-CREATE DATABASE IF NOT EXISTS `iagrit23_DADOS_ESTACAO`;
-CREATE TABLE IF NOT EXISTS `iagrit23_DADOS_ESTACAO`.DADOS (
+CREATE DATABASE IF NOT EXISTS `banco_de_dados`;
+CREATE TABLE IF NOT EXISTS `banco_de_dados`.DADOS (
   id INT AUTO_INCREMENT PRIMARY KEY,
   Data DATETIME DEFAULT CURRENT_TIMESTAMP,
   `Temp` FLOAT,
@@ -41,7 +41,7 @@ INSERT INTO `iagrit23_estacao`.usuario (usuario, senha) VALUES ('admin', MD5('ad
 -- Usuario do banco (senha de exemplo: troque fora do ambiente de testes)
 CREATE USER IF NOT EXISTS 'admin'@'%' IDENTIFIED BY 'admin';
 CREATE USER IF NOT EXISTS 'admin'@'localhost' IDENTIFIED BY 'admin';
-GRANT ALL ON `iagrit23_DADOS_ESTACAO`.* TO 'admin'@'%';
-GRANT ALL ON `iagrit23_DADOS_ESTACAO`.* TO 'admin'@'localhost';
+GRANT ALL ON `banco_de_dados`.* TO 'admin'@'%';
+GRANT ALL ON `banco_de_dados`.* TO 'admin'@'localhost';
 GRANT ALL ON `iagrit23_estacao`.* TO 'admin'@'%';
 GRANT ALL ON `iagrit23_estacao`.* TO 'admin'@'localhost';

@@ -3,7 +3,7 @@ header("Refresh:5");
 define ('HOST', 'localhost');
 define ('USUARIO', 'admin');
 define ('SENHA', 'admin');
-define ('DB', 'iagrit23_DADOS_ESTACAO');
+define ('DB', 'banco_de_dados');
 
 $cx = mysqli_connect(HOST, USUARIO, SENHA, DB) or die ('NÃO FOI POSSIVEL CONECTAR');
 

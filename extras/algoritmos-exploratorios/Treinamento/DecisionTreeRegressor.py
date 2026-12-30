@@ -11,7 +11,7 @@ from sklearn.preprocessing import MinMaxScaler
 from sklearn.tree import DecisionTreeRegressor
 
 # Importa Dados e mostras as 5 primeiras linhas
-df = pd.read_csv('/Volumes/Macintosh HD 2/Mestrado - PPGTCA/Programas/Dados/dados.csv', delimiter=';',
+df = pd.read_csv('dados/dados.csv', delimiter=';',
                  encoding='ISO-8859-1')
 df.head(5)
 
@@ -20,7 +20,7 @@ features = df.loc[:, df.columns != 'Pulverização '].values[:, 1:]
 labels = df.loc[:, 'Pulverização '].values
 
 # Calcula o tamanho do arquivo
-sz = os.path.getsize('/Volumes/Macintosh HD 2/Mestrado - PPGTCA/Programas/Dados/dados.csv')
+sz = os.path.getsize('dados/dados.csv')
 sz = ((sz / 1024) / 1024)
 colunas = df.shape[1]
 
