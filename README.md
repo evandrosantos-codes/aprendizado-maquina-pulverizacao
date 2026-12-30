@@ -3,9 +3,13 @@
 # i-Cida: aprendizado de máquina embarcado no auxílio à aplicação de defensivos agrícolas
 
 [![Arduino](https://img.shields.io/badge/Arduino-00878F?logo=arduino&logoColor=white)](https://www.arduino.cc)
+[![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white)](https://isocpp.org)
 [![Dissertação UTFPR](https://img.shields.io/badge/disserta%C3%A7%C3%A3o-UTFPR-f7c600)](https://repositorio.utfpr.edu.br/srv-riut-s01/api/core/bitstreams/4e647d45-c7da-47de-8165-ee1559d5081c/content)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](https://html.spec.whatwg.org)
 [![micromlgen](https://img.shields.io/badge/micromlgen-6e7781?logo=python&logoColor=white)](https://github.com/eloquentarduino/micromlgen)
+[![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)](https://www.mysql.com)
 [![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)](https://numpy.org)
+[![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)](https://www.php.net)
 [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org)
 [![Última atualização](https://img.shields.io/github/last-commit/evandrosantos-codes/icida-aprendizado-maquina-pulverizacao?label=atualizado)](https://github.com/evandrosantos-codes/icida-aprendizado-maquina-pulverizacao/commits/main)
