@@ -4,7 +4,7 @@ title: "Aprendizado de máquina embarcado no auxílio à aplicação de defensiv
 authors:
   - family-names: "Santos"
     given-names: "Evandro da Silva dos"
-repository-code: "https://github.com/evandrosantos-codes/icida-aprendizado-maquina-pulverizacao"
+repository-code: "https://github.com/evandrosantos-codes/aprendizado-maquina-pulverizacao"
 preferred-citation:
   type: thesis
   thesis-type: "Dissertação de mestrado"
@@ -16,4 +16,4 @@ preferred-citation:
   institution:
     name: "Universidade Tecnológica Federal do Paraná"
   url: "https://repositorio.utfpr.edu.br/srv-riut-s01/api/core/bitstreams/4e647d45-c7da-47de-8165-ee1559d5081c/content"
-license-url: "https://github.com/evandrosantos-codes/icida-aprendizado-maquina-pulverizacao/blob/main/LICENSE"
+license-url: "https://github.com/evandrosantos-codes/aprendizado-maquina-pulverizacao/blob/main/LICENSE"

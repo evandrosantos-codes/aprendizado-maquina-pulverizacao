@@ -15,8 +15,8 @@
 [![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)](https://www.php.net)
 [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org)
-[![Testes](https://img.shields.io/github/actions/workflow/status/evandrosantos-codes/icida-aprendizado-maquina-pulverizacao/tests.yml?label=testes)](https://github.com/evandrosantos-codes/icida-aprendizado-maquina-pulverizacao/actions/workflows/tests.yml)
-[![Última atualização](https://img.shields.io/github/last-commit/evandrosantos-codes/icida-aprendizado-maquina-pulverizacao?label=atualizado)](https://github.com/evandrosantos-codes/icida-aprendizado-maquina-pulverizacao/commits/main)
+[![Testes](https://img.shields.io/github/actions/workflow/status/evandrosantos-codes/aprendizado-maquina-pulverizacao/tests.yml?label=testes)](https://github.com/evandrosantos-codes/aprendizado-maquina-pulverizacao/actions/workflows/tests.yml)
+[![Última atualização](https://img.shields.io/github/last-commit/evandrosantos-codes/aprendizado-maquina-pulverizacao?label=atualizado)](https://github.com/evandrosantos-codes/aprendizado-maquina-pulverizacao/commits/main)
 
 Código da dissertação de mestrado **“Aplicação de algoritmos de aprendizagem supervisionada de máquina em sistemas embarcados no auxílio à aplicação de defensivos agrícolas”**.
 

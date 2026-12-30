@@ -7,7 +7,7 @@
 [![Arduino](https://img.shields.io/badge/Arduino-00878F?logo=arduino&logoColor=white)](https://www.arduino.cc)
 [![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white)](https://isocpp.org)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](https://html.spec.whatwg.org)
-[![Last commit](https://img.shields.io/github/last-commit/evandrosantos-codes/icida-aprendizado-maquina-pulverizacao?label=updated)](https://github.com/evandrosantos-codes/icida-aprendizado-maquina-pulverizacao/commits/main)
+[![Last commit](https://img.shields.io/github/last-commit/evandrosantos-codes/aprendizado-maquina-pulverizacao?label=updated)](https://github.com/evandrosantos-codes/aprendizado-maquina-pulverizacao/commits/main)
 [![License: all rights reserved](https://img.shields.io/badge/license-all%20rights%20reserved-lightgrey)](LICENSE)
 [![micromlgen](https://img.shields.io/badge/micromlgen-6e7781?logo=python&logoColor=white)](https://github.com/eloquentarduino/micromlgen)
 [![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)](https://www.mysql.com)
@@ -15,7 +15,7 @@
 [![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)](https://www.php.net)
 [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org)
-[![Tests](https://img.shields.io/github/actions/workflow/status/evandrosantos-codes/icida-aprendizado-maquina-pulverizacao/tests.yml?label=tests)](https://github.com/evandrosantos-codes/icida-aprendizado-maquina-pulverizacao/actions/workflows/tests.yml)
+[![Tests](https://img.shields.io/github/actions/workflow/status/evandrosantos-codes/aprendizado-maquina-pulverizacao/tests.yml?label=tests)](https://github.com/evandrosantos-codes/aprendizado-maquina-pulverizacao/actions/workflows/tests.yml)
 [![UTFPR thesis](https://img.shields.io/badge/thesis-UTFPR-f7c600)](https://repositorio.utfpr.edu.br/srv-riut-s01/api/core/bitstreams/4e647d45-c7da-47de-8165-ee1559d5081c/content)
 Code of the master's thesis **“Aplicação de algoritmos de aprendizagem supervisionada de máquina em sistemas embarcados no auxílio à aplicação de defensivos agrícolas”** (supervised machine learning on embedded systems to support pesticide application).
 
